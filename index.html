@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TravelBloom - Home</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="nav" role="banner">
+    <div class="container nav-inner">
+      <div class="brand"><a href="index.html">Travel<span class="accent">Bloom</span></a></div>
+
+      <nav class="nav-links" role="navigation" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About Us</a>
+        <a class="nav-link" href="contact.html">Contact Us</a>
+      </nav>
+
+      <!-- Search area included in the navbar (search input, search button, clear button) -->
+      <form id="searchForm" class="search" role="search" aria-label="Site search">
+        <input id="searchInput" aria-label="Search destinations" placeholder="Search destinations (try: beach, temple, country, Bali)" />
+        <button id="searchBtn" type="submit" class="btn">Search</button>
+        <button id="clearBtn" type="button" class="btn ghost">Clear</button>
+      </form>
+    </div>
+  </header>
+
+  <!-- HERO / INTRODUCTION -->
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <h1 id="hero-title">Explore. Discover. Bloom.</h1>
+          <p class="lead">TravelBloom helps curious travelers find culture-first experiences — from sunny beaches to peaceful temples and country-wide highlights. Start by searching a keyword (for example: <em>beach</em>, <em>temple</em>, or <em>country</em>).</p>
+          <p class="small-muted">Use the search in the top-right (or the fields below) to get recommendations.</p>
+        </div>
+
+        <aside class="hero-right" aria-hidden="true">
+          <div class="socials">Share: <span class="chip">#TravelBloom</span></div>
+          <a class="cta" href="contact.html">Book or Enquire</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- QUICK SEARCH SUGGESTIONS -->
+    <section class="container section">
+      <h2>Quick search examples</h2>
+      <div class="examples">
+        <button class="example" data-q="beach">beach</button>
+        <button class="example" data-q="temple">temple</button>
+        <button class="example" data-q="country">country</button>
+        <button class="example" data-q="Bali">Bali</button>
+        <button class="example" data-q="Thailand">Thailand</button>
+      </div>
+    </section>
+
+    <!-- RECOMMENDATIONS -->
+    <section id="recommendations" class="container section">
+      <h2>Recommendations</h2>
+      <p id="resultsSummary" class="muted">Search to see category-based recommendations (beaches, temples, countries).</p>
+
+      <!-- three categorized result areas -->
+      <div id="beachArea" class="category" hidden>
+        <h3>Beaches</h3>
+        <div class="cards" id="beachCards"></div>
+      </div>
+
+      <div id="templeArea" class="category" hidden>
+        <h3>Temples</h3>
+        <div class="cards" id="templeCards"></div>
+      </div>
+
+      <div id="countryArea" class="category" hidden>
+        <h3>Country highlights</h3>
+        <div class="cards" id="countryCards"></div>
+      </div>
+    </section>
+
+    <!-- fallback curated picks (always present) -->
+    <section class="container section">
+      <h2>Curated Picks</h2>
+      <p class="muted">Hand-picked places if you want to browse without searching.</p>
+      <div class="cards" id="curated"></div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <small>© <span id="year"></span> TravelBloom — public GitHub repo: <em>put-your-repo-url-here</em></small>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

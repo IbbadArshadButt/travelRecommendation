@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About Us - TravelBloom</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand"><a href="index.html">Travel<span class="accent">Bloom</span></a></div>
+      <nav class="nav-links" role="navigation" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About Us</a>
+        <a class="nav-link" href="contact.html">Contact Us</a>
+      </nav>
+
+      <form class="search" aria-hidden="true">
+        <input placeholder="Search (on Home page)" disabled />
+        <button class="btn ghost" disabled>Search</button>
+        <button class="btn ghost small" disabled>Clear</button>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <section class="container section">
+      <h1>About TravelBloom</h1>
+      <p>TravelBloom is a small travel platform built to help explorers discover beaches, temples and country highlights with culture-first recommendations. We prioritize simple, reliable suggestions and an easy booking/contact flow for learners and travelers alike.</p>
+
+      <h2>Meet the team</h2>
+      <div class="team">
+        <div class="member">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=60" alt="Team member 1" />
+          <h4>Ali Khan</h4>
+          <p class="muted">Founder & Product</p>
+        </div>
+        <div class="member">
+          <img src="https://images.unsplash.com/photo-1545996124-4b5b9a3ca5cc?auto=format&fit=crop&w=400&q=60" alt="Team member 2" />
+          <h4>Sara Ahmed</h4>
+          <p class="muted">UX Designer</p>
+        </div>
+        <div class="member">
+          <img src="https://images.unsplash.com/photo-1544006659-f0b21884ce1d?auto=format&fit=crop&w=400&q=60" alt="Team member 3" />
+          <h4>Omar Rizvi</h4>
+          <p class="muted">Developer</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <small>© <span id="year2"></span> TravelBloom</small>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year2').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

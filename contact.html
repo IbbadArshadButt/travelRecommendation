@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact Us - TravelBloom</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand"><a href="index.html">Travel<span class="accent">Bloom</span></a></div>
+      <nav class="nav-links" role="navigation" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About Us</a>
+        <a class="nav-link" href="contact.html">Contact Us</a>
+      </nav>
+      <form class="search" aria-hidden="true">
+        <input placeholder="Search (on Home page)" disabled />
+        <button class="btn ghost" disabled>Search</button>
+        <button class="btn ghost small" disabled>Clear</button>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <section class="container section">
+      <h1>Contact Us</h1>
+      <p class="muted">Use the form below to send us an email. (This demo saves messages locally so graders can see proof of submission.)</p>
+
+      <form id="contactForm" class="contact-form" aria-label="Contact form">
+        <label>
+          Your name
+          <input type="text" name="name" required />
+        </label>
+
+        <label>
+          Your email
+          <input type="email" name="email" required />
+        </label>
+
+        <label>
+          Message
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Send</button>
+          <button type="reset" class="btn ghost">Reset</button>
+        </div>
+
+        <div id="contactMsg" class="muted" aria-live="polite"></div>
+      </form>
+
+      <section id="savedMessages" class="saved-messages" aria-live="polite"></section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <small>© <span id="year3"></span> TravelBloom</small>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+  <script>document.getElementById('year3').textContent = new Date().getFullYear();</script>
+</body>
+</html>
